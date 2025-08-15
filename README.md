@@ -1,0 +1,1 @@
+# digital_skola_homework_session_6_sql_fundamentals
